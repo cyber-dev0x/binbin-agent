@@ -1,0 +1,29 @@
+{
+  "name": "binbin-agent",
+  "version": "0.1.0",
+  "description": "Lightweight autonomous AI agent for binary decision-making and task execution",
+  "type": "module",
+  "exports": { ".": "./src/index.js" },
+  "bin": { "binbin": "./src/cli.js" },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test tests/"
+  },
+  "keywords": ["ai", "agent", "autonomous", "llm", "decision", "binary"],
+  "author": "Binbin Contributors",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.37.0",
+    "openai": "^4.77.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "@types/node": "^22.0.0"
+  },
+  "engines": { "node": ">=20.0.0" },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cyber-dev0x/binbin-agent.git"
+  }
+}
